@@ -1,0 +1,16 @@
+a = int(input())
+
+if a == 0 :
+     print("Nol")
+elif a < 0:
+    print("Satuan")
+elif a < 10:
+    print("Satuan")
+elif a == 10:
+    print("Puluhan")
+elif 11 <= a <= 19:
+    print("Belasan")
+elif 20 <= a <= 99:
+    print("Puluhan")
+else:
+    print("Anda Menginput Melebihi Limit Bilangan")
